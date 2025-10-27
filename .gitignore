@@ -1,0 +1,28 @@
+# 🧠 Python cache & metadata
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# 🧰 Manim output folders
+media/
+videos/
+renders/
+partial_movie_files/
+
+# 🧱 IDE a OS věci
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 🧩 Virtuální prostředí
+venv/
+env/
+.venv/
+
+# 📦 Build nebo dočasné soubory
+build/
+dist/
+*.egg-info/
